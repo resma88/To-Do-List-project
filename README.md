@@ -1,0 +1,2 @@
+# To-Do-List-project
+A clean, minimal, and fully responsive To-Do List web application built using HTML, CSS, and JavaScript. It helps you manage your daily tasks easily — add new tasks, edit them, delete when done, and track your productivity.   ---  🚀 Features  ✅ Add new tasks easily ✏ Edit existing tasks ❌ Delete unwanted tasks ✔ Mark tasks as completed 💾 Save tasks using Local Storage (so data stays after refresh) 📱 Fully responsive — works on mobile, tablet, and desktop
